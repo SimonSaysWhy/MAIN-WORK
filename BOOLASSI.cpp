@@ -1,6 +1,5 @@
-/* I was planning on using cin, which was something taught in my intro class to make this interactive using 1 and 0,
- but i have decide not to because i wouldnt be able to fully explain why it works, 
-and we know mindless coding is bad. */
+// Status: In Development 
+
 #include <iostream>
 
 using std::cout;
@@ -34,6 +33,14 @@ int main() {
         cout << " You may enter my Factory. " << endl;
 
     }
+    /* This else statement here is our saftey net incase both our if and else if are false.
+    we have attached no condition to this statement to do that.
+    else here will take care of any other possibility.
+    */
+    else {
+        cout << "The factory is closed." << endl; 
+    }
+
     /* This is a new if statement, so it is checked sperately from our first if
     and else if.
     || is our OR operator.
